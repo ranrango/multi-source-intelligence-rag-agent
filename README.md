@@ -23,14 +23,13 @@
 | Tool Calling | 实体抽取、时间线整理、风险评估、报告生成都是独立工具 |
 | 可追溯报告 | 每个结论都带证据编号、来源、来源类型和置信度 |
 | 工程可交付 | 提供 CLI、FastAPI、Docker、测试、API 文档和部署说明 |
-| 面试可讲 | 文档中包含架构图、项目讲述稿、常见追问回答和可扩展方案 |
+| 文档完备 | 提供架构设计、API 规范、部署验收、评估体系与演进路线图 |
 
 ## 快速开始
 
 不安装依赖也可以运行 CLI 演示：
 
 ```bash
-cd 01_multi_source_intelligence_rag_agent
 python3 -m src.app.cli --question "北岭港东侧堤坝无人机活动是否异常？请说明证据和风险。"
 ```
 
@@ -100,7 +99,7 @@ make container-check
 ## 项目结构
 
 ```text
-01_multi_source_intelligence_rag_agent/
+multi-source-intelligence-rag-agent/
 ├── src/app/
 │   ├── main.py          # FastAPI 入口
 │   ├── cli.py           # 命令行演示入口
@@ -110,7 +109,7 @@ make container-check
 ├── data/                # 多源模拟情报资料
 ├── examples/            # 请求样例和预期报告
 ├── scripts/             # smoke test 等工程脚本
-├── docs/                # 架构、API、部署、评估、路线图、面试稿
+├── docs/                # 架构、API、部署、评估、路线图文档
 ├── tests/               # 核心流程测试
 ├── Dockerfile
 ├── docker-compose.yml
